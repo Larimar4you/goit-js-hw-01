@@ -1,26 +1,3 @@
-/* #завдання */
-/*
-
-
-Доповни код функції так, щоб вона повертала число —загальну ширину елемента. 
-При розрахунку загальної ширини орієнтуйся на те, що значення box-sizing дорівнює border-box.
-
-Візьми код нижче і встав після оголошення своєї функції для перевірки коректності її роботи. 
-У консоль будуть виведені результати її роботи.
-
-console.log(getElementWidth("50px", "8px", "4px")); // 74
-console.log(getElementWidth("60px", "12px", "8.5px")); // 101
-console.log(getElementWidth("200px", "0px", "0px")); // 200
-
-На що буде звертати увагу ментор при перевірці:
-
-Оголошена функція getElementWidth(content, padding, border)
-Виклик getElementWidth("50px", "8px", "4px") повертає число 74
-Виклик getElementWidth("60px", "12px", "8.5px") повертає число 101
-Виклик getElementWidth("200px", "0px", "0px") повертає число 200
-Виклик getElementWidth з будь якими-валідними аргументами повертає правильне значення
-*/
-
 `use strict`;
     function getElementWidth(content, padding, border) {
         const contentWidth = parseFloat (content);
@@ -30,7 +7,17 @@ console.log(getElementWidth("200px", "0px", "0px")); // 200
     return contentWidth + paddingWidth + borderWidth;
     }
 
-    /* Перевiрка функцii */
-    console.log(getElementWidth("50px", "8px", "4px")); // 74
-    console.log(getElementWidth("60px", "12px", "8.5px")); // 101
-    console.log(getElementWidth("200px", "0px", "0px")); // 200
+    console.log(getElementWidth("50px", "8px", "4px"));
+    console.log(getElementWidth("60px", "12px", "8.5px")); 
+    console.log(getElementWidth("200px", "0px", "0px")); 
+
+    // Live reload enabled.
+// task-1.js:9 You ordered 5 droids worth 15000 credits!
+// task-1.js:10 You ordered 3 droids worth 3000 credits!
+// task-1.js:11 You ordered 10 droids worth 5000 credits!
+// task-2.js:38 Shipping to Australia will cost 170 credits
+// task-2.js:39 Shipping to Germany will cost 100 credits
+// task-2.js:40 Shipping to Sweden will cost 120 credits
+// task-3.js:34 74
+// task-3.js:35 101
+// task-3.js:36 200
